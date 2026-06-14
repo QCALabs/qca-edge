@@ -1,0 +1,6 @@
+[project]
+name = "qca-qca-edge"
+slug = "qca-qca-edge"
+
+[amem]
+server = "https://amem.flusci.org"
